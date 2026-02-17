@@ -1,6 +1,6 @@
-/* Editorial Authority Design Theme
-   - Magazine-inspired layout with data-driven storytelling
-   - Restrained palette: forest green (#1b4332), terracotta (#d4a373), off-white (#f8f6f1), charcoal (#2d2d2d)
+/* ConTech HQ Brand Design
+   - Professional, modern layout with data-driven storytelling
+   - Brand palette: Navy blue (#2D3E7C), light accents, off-white, charcoal
    - Typography: Fraunces (display), Inter (body), JetBrains Mono (data)
    - Generous whitespace, refined interactions, editorial sophistication
 */
@@ -36,34 +36,35 @@ export default function Home() {
       <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
         <div className="container">
           <div className="flex items-center justify-between h-16">
-            <div className="flex items-center space-x-2">
-              <div className="w-8 h-8 rounded bg-[oklch(0.32_0.08_155)] flex items-center justify-center">
-                <span className="text-white font-bold text-sm">CH</span>
-              </div>
-              <span className="font-semibold text-lg">ConTech HQ</span>
+            <div className="flex items-center">
+              <img 
+                src="https://files.manuscdn.com/user_upload_by_module/session_file/310419663032613412/pQFyUNEKfxVEWzVz.png" 
+                alt="ConTech HQ Logo" 
+                className="h-8"
+              />
             </div>
             
             <div className="hidden md:flex items-center space-x-6 text-sm">
-              <button onClick={() => scrollToSection('opportunity')} className="hover:text-[oklch(0.32_0.08_155)] transition-colors">
+              <button onClick={() => scrollToSection('opportunity')} className="hover:text-[oklch(0.32_0.08_265)] transition-colors">
                 Opportunity
               </button>
-              <button onClick={() => scrollToSection('scope')} className="hover:text-[oklch(0.32_0.08_155)] transition-colors">
+              <button onClick={() => scrollToSection('scope')} className="hover:text-[oklch(0.32_0.08_265)] transition-colors">
                 Scope
               </button>
-              <button onClick={() => scrollToSection('requirements')} className="hover:text-[oklch(0.32_0.08_155)] transition-colors">
+              <button onClick={() => scrollToSection('requirements')} className="hover:text-[oklch(0.32_0.08_265)] transition-colors">
                 Requirements
               </button>
-              <button onClick={() => scrollToSection('evaluation')} className="hover:text-[oklch(0.32_0.08_155)] transition-colors">
+              <button onClick={() => scrollToSection('evaluation')} className="hover:text-[oklch(0.32_0.08_265)] transition-colors">
                 Evaluation
               </button>
-              <button onClick={() => scrollToSection('timeline')} className="hover:text-[oklch(0.32_0.08_155)] transition-colors">
+              <button onClick={() => scrollToSection('timeline')} className="hover:text-[oklch(0.32_0.08_265)] transition-colors">
                 Timeline
               </button>
             </div>
             
             <Button 
               onClick={() => scrollToSection('submit')}
-              className="bg-[oklch(0.32_0.08_155)] hover:bg-[oklch(0.28_0.08_155)] text-white"
+              className="bg-[oklch(0.32_0.08_265)] hover:bg-[oklch(0.28_0.08_265)] text-white"
             >
               Submit Proposal
             </Button>
@@ -86,7 +87,7 @@ export default function Home() {
         
         <div className="container relative z-10">
           <div className="max-w-3xl">
-            <Badge className="mb-6 bg-[oklch(0.68_0.09_55)] text-white hover:bg-[oklch(0.68_0.09_55)]">
+            <Badge className="mb-6 bg-[oklch(0.65_0.12_265)] text-white hover:bg-[oklch(0.65_0.12_265)]">
               Request for Proposal
             </Badge>
             
@@ -102,7 +103,7 @@ export default function Home() {
               <Button 
                 size="lg"
                 onClick={() => scrollToSection('submit')}
-                className="bg-[oklch(0.32_0.08_155)] hover:bg-[oklch(0.28_0.08_155)] text-white"
+                className="bg-[oklch(0.32_0.08_265)] hover:bg-[oklch(0.28_0.08_265)] text-white"
               >
                 Submit Your Proposal
                 <ArrowRight className="ml-2 h-5 w-5" />
@@ -118,15 +119,15 @@ export default function Home() {
             
             <div className="grid grid-cols-3 gap-6 pt-8 border-t border-border">
               <div>
-                <div className="font-mono text-2xl font-bold text-[oklch(0.32_0.08_155)] mb-1">$350</div>
+                <div className="font-mono text-2xl font-bold text-[oklch(0.32_0.08_265)] mb-1">$350</div>
                 <div className="text-sm text-muted-foreground">Per SQL Investment</div>
               </div>
               <div>
-                <div className="font-mono text-2xl font-bold text-[oklch(0.32_0.08_155)] mb-1">60-120</div>
+                <div className="font-mono text-2xl font-bold text-[oklch(0.32_0.08_265)] mb-1">60-120</div>
                 <div className="text-sm text-muted-foreground">SQLs/Month Target</div>
               </div>
               <div>
-                <div className="font-mono text-2xl font-bold text-[oklch(0.32_0.08_155)] mb-1">3 Mo</div>
+                <div className="font-mono text-2xl font-bold text-[oklch(0.32_0.08_265)] mb-1">3 Mo</div>
                 <div className="text-sm text-muted-foreground">Initial Contract</div>
               </div>
             </div>
@@ -149,8 +150,8 @@ export default function Home() {
               <Card>
                 <CardContent className="pt-6">
                   <div className="flex items-start space-x-4">
-                    <div className="w-12 h-12 rounded-lg bg-[oklch(0.32_0.08_155)]/10 flex items-center justify-center flex-shrink-0">
-                      <Globe className="h-6 w-6 text-[oklch(0.32_0.08_155)]" />
+                    <div className="w-12 h-12 rounded-lg bg-[oklch(0.32_0.08_265)]/10 flex items-center justify-center flex-shrink-0">
+                      <Globe className="h-6 w-6 text-[oklch(0.32_0.08_265)]" />
                     </div>
                     <div>
                       <h3 className="text-xl font-bold mb-2">Market Leadership</h3>
@@ -165,8 +166,8 @@ export default function Home() {
               <Card>
                 <CardContent className="pt-6">
                   <div className="flex items-start space-x-4">
-                    <div className="w-12 h-12 rounded-lg bg-[oklch(0.68_0.09_55)]/10 flex items-center justify-center flex-shrink-0">
-                      <TrendingUp className="h-6 w-6 text-[oklch(0.68_0.09_55)]" />
+                    <div className="w-12 h-12 rounded-lg bg-[oklch(0.65_0.12_265)]/10 flex items-center justify-center flex-shrink-0">
+                      <TrendingUp className="h-6 w-6 text-[oklch(0.65_0.12_265)]" />
                     </div>
                     <div>
                       <h3 className="text-xl font-bold mb-2">Projected Growth</h3>
@@ -209,7 +210,7 @@ export default function Home() {
                 <h3 className="text-2xl font-bold mb-6">Why Partner with Us</h3>
                 <div className="space-y-6">
                   <div className="flex items-start space-x-4">
-                    <CheckCircle2 className="h-6 w-6 text-[oklch(0.32_0.08_155)] flex-shrink-0 mt-1" />
+                    <CheckCircle2 className="h-6 w-6 text-[oklch(0.32_0.08_265)] flex-shrink-0 mt-1" />
                     <div>
                       <h4 className="font-semibold mb-2">Premium Compensation</h4>
                       <p className="text-muted-foreground">
@@ -219,7 +220,7 @@ export default function Home() {
                   </div>
                   
                   <div className="flex items-start space-x-4">
-                    <CheckCircle2 className="h-6 w-6 text-[oklch(0.32_0.08_155)] flex-shrink-0 mt-1" />
+                    <CheckCircle2 className="h-6 w-6 text-[oklch(0.32_0.08_265)] flex-shrink-0 mt-1" />
                     <div>
                       <h4 className="font-semibold mb-2">Predictable Revenue</h4>
                       <p className="text-muted-foreground">
@@ -229,7 +230,7 @@ export default function Home() {
                   </div>
                   
                   <div className="flex items-start space-x-4">
-                    <CheckCircle2 className="h-6 w-6 text-[oklch(0.32_0.08_155)] flex-shrink-0 mt-1" />
+                    <CheckCircle2 className="h-6 w-6 text-[oklch(0.32_0.08_265)] flex-shrink-0 mt-1" />
                     <div>
                       <h4 className="font-semibold mb-2">Specialized Vertical</h4>
                       <p className="text-muted-foreground">
@@ -239,7 +240,7 @@ export default function Home() {
                   </div>
                   
                   <div className="flex items-start space-x-4">
-                    <CheckCircle2 className="h-6 w-6 text-[oklch(0.32_0.08_155)] flex-shrink-0 mt-1" />
+                    <CheckCircle2 className="h-6 w-6 text-[oklch(0.32_0.08_265)] flex-shrink-0 mt-1" />
                     <div>
                       <h4 className="font-semibold mb-2">Long-Term Partnership</h4>
                       <p className="text-muted-foreground">
@@ -260,7 +261,7 @@ export default function Home() {
               </div>
             </div>
             
-            <div className="bg-[oklch(0.32_0.08_155)]/5 rounded-lg p-8 border-l-4 border-[oklch(0.32_0.08_155)]">
+            <div className="bg-[oklch(0.32_0.08_265)]/5 rounded-lg p-8 border-l-4 border-[oklch(0.32_0.08_265)]">
               <h3 className="text-2xl font-bold mb-4">Program Economics</h3>
               <p className="text-lg text-muted-foreground mb-6">
                 Our vendor clients pay <span className="font-mono font-bold text-foreground">$575 per SQL</span>, reflecting the premium nature of our offering. We value quality over cost and are prepared to pay competitive rates for partners who consistently meet our rigorous standards.
@@ -290,7 +291,7 @@ export default function Home() {
               <Card>
                 <CardContent className="pt-6">
                   <div className="flex items-start space-x-4 mb-4">
-                    <div className="w-12 h-12 rounded-lg bg-[oklch(0.32_0.08_155)] text-white flex items-center justify-center flex-shrink-0 font-bold">
+                    <div className="w-12 h-12 rounded-lg bg-[oklch(0.32_0.08_265)] text-white flex items-center justify-center flex-shrink-0 font-bold">
                       1
                     </div>
                     <div className="flex-1">
@@ -344,7 +345,7 @@ export default function Home() {
               <Card>
                 <CardContent className="pt-6">
                   <div className="flex items-start space-x-4 mb-4">
-                    <div className="w-12 h-12 rounded-lg bg-[oklch(0.32_0.08_155)] text-white flex items-center justify-center flex-shrink-0 font-bold">
+                    <div className="w-12 h-12 rounded-lg bg-[oklch(0.32_0.08_265)] text-white flex items-center justify-center flex-shrink-0 font-bold">
                       2
                     </div>
                     <div className="flex-1">
@@ -357,25 +358,25 @@ export default function Home() {
                   
                   <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 ml-16">
                     <div className="bg-muted/50 rounded-lg p-4">
-                      <h4 className="font-bold mb-2 text-[oklch(0.32_0.08_155)]">Budget</h4>
+                      <h4 className="font-bold mb-2 text-[oklch(0.32_0.08_265)]">Budget</h4>
                       <p className="text-sm text-muted-foreground">
                         Confirm allocated or obtainable budget for software solution within planning cycle
                       </p>
                     </div>
                     <div className="bg-muted/50 rounded-lg p-4">
-                      <h4 className="font-bold mb-2 text-[oklch(0.32_0.08_155)]">Authority</h4>
+                      <h4 className="font-bold mb-2 text-[oklch(0.32_0.08_265)]">Authority</h4>
                       <p className="text-sm text-muted-foreground">
                         Identify decision-makers with purchasing authority or significant influence
                       </p>
                     </div>
                     <div className="bg-muted/50 rounded-lg p-4">
-                      <h4 className="font-bold mb-2 text-[oklch(0.32_0.08_155)]">Need</h4>
+                      <h4 className="font-bold mb-2 text-[oklch(0.32_0.08_265)]">Need</h4>
                       <p className="text-sm text-muted-foreground">
                         Document specific, concrete pain points or business challenges to solve
                       </p>
                     </div>
                     <div className="bg-muted/50 rounded-lg p-4">
-                      <h4 className="font-bold mb-2 text-[oklch(0.32_0.08_155)]">Timeline</h4>
+                      <h4 className="font-bold mb-2 text-[oklch(0.32_0.08_265)]">Timeline</h4>
                       <p className="text-sm text-muted-foreground">
                         Establish realistic evaluation and decision-making timeline (typically 3-6 months)
                       </p>
@@ -388,7 +389,7 @@ export default function Home() {
               <Card>
                 <CardContent className="pt-6">
                   <div className="flex items-start space-x-4 mb-4">
-                    <div className="w-12 h-12 rounded-lg bg-[oklch(0.32_0.08_155)] text-white flex items-center justify-center flex-shrink-0 font-bold">
+                    <div className="w-12 h-12 rounded-lg bg-[oklch(0.32_0.08_265)] text-white flex items-center justify-center flex-shrink-0 font-bold">
                       3
                     </div>
                     <div className="flex-1">
@@ -402,28 +403,28 @@ export default function Home() {
                   <div className="ml-16">
                     <div className="grid md:grid-cols-2 gap-4">
                       <div className="flex items-start space-x-3">
-                        <FileText className="h-5 w-5 text-[oklch(0.68_0.09_55)] flex-shrink-0 mt-0.5" />
+                        <FileText className="h-5 w-5 text-[oklch(0.65_0.12_265)] flex-shrink-0 mt-0.5" />
                         <div>
                           <h4 className="font-semibold text-sm mb-1">Company Profile</h4>
                           <p className="text-sm text-muted-foreground">Name, size, revenue, location, business type</p>
                         </div>
                       </div>
                       <div className="flex items-start space-x-3">
-                        <Users className="h-5 w-5 text-[oklch(0.68_0.09_55)] flex-shrink-0 mt-0.5" />
+                        <Users className="h-5 w-5 text-[oklch(0.65_0.12_265)] flex-shrink-0 mt-0.5" />
                         <div>
                           <h4 className="font-semibold text-sm mb-1">Decision Maker Info</h4>
                           <p className="text-sm text-muted-foreground">Name, title, email, phone, LinkedIn profile</p>
                         </div>
                       </div>
                       <div className="flex items-start space-x-3">
-                        <Target className="h-5 w-5 text-[oklch(0.68_0.09_55)] flex-shrink-0 mt-0.5" />
+                        <Target className="h-5 w-5 text-[oklch(0.65_0.12_265)] flex-shrink-0 mt-0.5" />
                         <div>
                           <h4 className="font-semibold text-sm mb-1">Pain Points</h4>
                           <p className="text-sm text-muted-foreground">Detailed challenges in prospect's own words</p>
                         </div>
                       </div>
                       <div className="flex items-start space-x-3">
-                        <BarChart3 className="h-5 w-5 text-[oklch(0.68_0.09_55)] flex-shrink-0 mt-0.5" />
+                        <BarChart3 className="h-5 w-5 text-[oklch(0.65_0.12_265)] flex-shrink-0 mt-0.5" />
                         <div>
                           <h4 className="font-semibold text-sm mb-1">Current Tech Stack</h4>
                           <p className="text-sm text-muted-foreground">Existing tools and integration requirements</p>
@@ -438,7 +439,7 @@ export default function Home() {
               <Card>
                 <CardContent className="pt-6">
                   <div className="flex items-start space-x-4">
-                    <div className="w-12 h-12 rounded-lg bg-[oklch(0.32_0.08_155)] text-white flex items-center justify-center flex-shrink-0 font-bold">
+                    <div className="w-12 h-12 rounded-lg bg-[oklch(0.32_0.08_265)] text-white flex items-center justify-center flex-shrink-0 font-bold">
                       4
                     </div>
                     <div className="flex-1">
@@ -446,7 +447,7 @@ export default function Home() {
                       <p className="text-muted-foreground mb-4">
                         Conduct internal QA before submission. Leads not meeting standards will be rejected and must be replaced at no additional cost.
                       </p>
-                      <div className="bg-[oklch(0.32_0.08_155)]/5 rounded-lg p-4 border-l-4 border-[oklch(0.32_0.08_155)]">
+                      <div className="bg-[oklch(0.32_0.08_265)]/5 rounded-lg p-4 border-l-4 border-[oklch(0.32_0.08_265)]">
                         <p className="font-semibold mb-2">Performance Target</p>
                         <p className="text-sm text-muted-foreground">
                           Agencies are expected to maintain a <span className="font-mono font-bold text-foreground">&gt;95%</span> acceptance rate after initial ramp-up period. Consistently low acceptance rates may result in contract termination.
@@ -477,40 +478,40 @@ export default function Home() {
               <Card>
                 <CardContent className="pt-6">
                   <div className="flex items-center space-x-3 mb-6">
-                    <Award className="h-8 w-8 text-[oklch(0.32_0.08_155)]" />
+                    <Award className="h-8 w-8 text-[oklch(0.32_0.08_265)]" />
                     <h3 className="text-2xl font-bold">Required Qualifications</h3>
                   </div>
                   <div className="space-y-4">
                     <div className="flex items-start space-x-3">
-                      <CheckCircle2 className="h-5 w-5 text-[oklch(0.32_0.08_155)] flex-shrink-0 mt-0.5" />
+                      <CheckCircle2 className="h-5 w-5 text-[oklch(0.32_0.08_265)] flex-shrink-0 mt-0.5" />
                       <div>
                         <h4 className="font-semibold mb-1">Years in Business</h4>
                         <p className="text-sm text-muted-foreground">Minimum 2 years as lead generation agency</p>
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <CheckCircle2 className="h-5 w-5 text-[oklch(0.32_0.08_155)] flex-shrink-0 mt-0.5" />
+                      <CheckCircle2 className="h-5 w-5 text-[oklch(0.32_0.08_265)] flex-shrink-0 mt-0.5" />
                       <div>
                         <h4 className="font-semibold mb-1">B2B Software Experience</h4>
                         <p className="text-sm text-muted-foreground">Proven track record with B2B SaaS companies</p>
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <CheckCircle2 className="h-5 w-5 text-[oklch(0.32_0.08_155)] flex-shrink-0 mt-0.5" />
+                      <CheckCircle2 className="h-5 w-5 text-[oklch(0.32_0.08_265)] flex-shrink-0 mt-0.5" />
                       <div>
                         <h4 className="font-semibold mb-1">BANT Qualification Expertise</h4>
                         <p className="text-sm text-muted-foreground">Demonstrated methodology with case studies</p>
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <CheckCircle2 className="h-5 w-5 text-[oklch(0.32_0.08_155)] flex-shrink-0 mt-0.5" />
+                      <CheckCircle2 className="h-5 w-5 text-[oklch(0.32_0.08_265)] flex-shrink-0 mt-0.5" />
                       <div>
                         <h4 className="font-semibold mb-1">Compliance & Data Privacy</h4>
                         <p className="text-sm text-muted-foreground">GDPR, CCPA, CAN-SPAM compliance documentation</p>
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <CheckCircle2 className="h-5 w-5 text-[oklch(0.32_0.08_155)] flex-shrink-0 mt-0.5" />
+                      <CheckCircle2 className="h-5 w-5 text-[oklch(0.32_0.08_265)] flex-shrink-0 mt-0.5" />
                       <div>
                         <h4 className="font-semibold mb-1">Scalability</h4>
                         <p className="text-sm text-muted-foreground">Capacity for consistent monthly lead volume</p>
@@ -523,40 +524,40 @@ export default function Home() {
               <Card>
                 <CardContent className="pt-6">
                   <div className="flex items-center space-x-3 mb-6">
-                    <Shield className="h-8 w-8 text-[oklch(0.68_0.09_55)]" />
+                    <Shield className="h-8 w-8 text-[oklch(0.65_0.12_265)]" />
                     <h3 className="text-2xl font-bold">Preferred Qualifications</h3>
                   </div>
                   <div className="space-y-4">
                     <div className="flex items-start space-x-3">
-                      <div className="w-5 h-5 rounded-full border-2 border-[oklch(0.68_0.09_55)] flex-shrink-0 mt-0.5" />
+                      <div className="w-5 h-5 rounded-full border-2 border-[oklch(0.65_0.12_265)] flex-shrink-0 mt-0.5" />
                       <div>
                         <h4 className="font-semibold mb-1">Construction Industry Experience</h4>
                         <p className="text-sm text-muted-foreground">Prior work with construction companies or tech vendors</p>
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <div className="w-5 h-5 rounded-full border-2 border-[oklch(0.68_0.09_55)] flex-shrink-0 mt-0.5" />
+                      <div className="w-5 h-5 rounded-full border-2 border-[oklch(0.65_0.12_265)] flex-shrink-0 mt-0.5" />
                       <div>
                         <h4 className="font-semibold mb-1">Multi-Channel Sourcing</h4>
                         <p className="text-sm text-muted-foreground">Multiple lead generation channels, not single-method reliance</p>
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <div className="w-5 h-5 rounded-full border-2 border-[oklch(0.68_0.09_55)] flex-shrink-0 mt-0.5" />
+                      <div className="w-5 h-5 rounded-full border-2 border-[oklch(0.65_0.12_265)] flex-shrink-0 mt-0.5" />
                       <div>
                         <h4 className="font-semibold mb-1">Technology Platform</h4>
                         <p className="text-sm text-muted-foreground">CRM or lead management system for tracking</p>
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <div className="w-5 h-5 rounded-full border-2 border-[oklch(0.68_0.09_55)] flex-shrink-0 mt-0.5" />
+                      <div className="w-5 h-5 rounded-full border-2 border-[oklch(0.65_0.12_265)] flex-shrink-0 mt-0.5" />
                       <div>
                         <h4 className="font-semibold mb-1">Geographic Coverage</h4>
                         <p className="text-sm text-muted-foreground">Presence in North America, EU, and Oceania markets</p>
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <div className="w-5 h-5 rounded-full border-2 border-[oklch(0.68_0.09_55)] flex-shrink-0 mt-0.5" />
+                      <div className="w-5 h-5 rounded-full border-2 border-[oklch(0.65_0.12_265)] flex-shrink-0 mt-0.5" />
                       <div>
                         <h4 className="font-semibold mb-1">Client References</h4>
                         <p className="text-sm text-muted-foreground">References from B2B software companies</p>
@@ -586,7 +587,7 @@ export default function Home() {
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               <Card>
                 <CardContent className="pt-6 text-center">
-                  <div className="text-4xl font-bold font-mono text-[oklch(0.32_0.08_155)] mb-2">&gt;95%</div>
+                  <div className="text-4xl font-bold font-mono text-[oklch(0.32_0.08_265)] mb-2">&gt;95%</div>
                   <h4 className="font-semibold mb-2">Acceptance Rate</h4>
                   <p className="text-sm text-muted-foreground">
                     Submitted leads accepted by ConTech HQ after QA review
@@ -596,7 +597,7 @@ export default function Home() {
               
               <Card>
                 <CardContent className="pt-6 text-center">
-                  <div className="text-4xl font-bold font-mono text-[oklch(0.32_0.08_155)] mb-2">&gt;80%</div>
+                  <div className="text-4xl font-bold font-mono text-[oklch(0.32_0.08_265)] mb-2">&gt;80%</div>
                   <h4 className="font-semibold mb-2">SQL-to-Demo</h4>
                   <p className="text-sm text-muted-foreground">
                     Accepted SQLs resulting in scheduled product demo
@@ -606,7 +607,7 @@ export default function Home() {
               
               <Card>
                 <CardContent className="pt-6 text-center">
-                  <div className="text-4xl font-bold font-mono text-[oklch(0.32_0.08_155)] mb-2">&gt;20%</div>
+                  <div className="text-4xl font-bold font-mono text-[oklch(0.32_0.08_265)] mb-2">&gt;20%</div>
                   <h4 className="font-semibold mb-2">SQL-to-Customer</h4>
                   <p className="text-sm text-muted-foreground">
                     Accepted SQLs becoming paying customers (6-month period)
@@ -616,7 +617,7 @@ export default function Home() {
               
               <Card>
                 <CardContent className="pt-6 text-center">
-                  <div className="text-4xl font-bold font-mono text-[oklch(0.32_0.08_155)] mb-2">100%</div>
+                  <div className="text-4xl font-bold font-mono text-[oklch(0.32_0.08_265)] mb-2">100%</div>
                   <h4 className="font-semibold mb-2">Data Quality</h4>
                   <p className="text-sm text-muted-foreground">
                     No incorrect contact info, duplicates, or data errors
@@ -649,7 +650,7 @@ export default function Home() {
                 <CardContent className="pt-6">
                   <div className="flex items-center justify-between mb-2">
                     <h3 className="text-xl font-bold">Value for Money</h3>
-                    <Badge className="bg-[oklch(0.32_0.08_155)] text-white">30%</Badge>
+                    <Badge className="bg-[oklch(0.32_0.08_265)] text-white">30%</Badge>
                   </div>
                   <p className="text-muted-foreground">
                     Pricing competitiveness relative to quality and scope of services offered. We seek the best value, not the lowest cost.
@@ -661,7 +662,7 @@ export default function Home() {
                 <CardContent className="pt-6">
                   <div className="flex items-center justify-between mb-2">
                     <h3 className="text-xl font-bold">Track Record and References</h3>
-                    <Badge className="bg-[oklch(0.32_0.08_155)] text-white">25%</Badge>
+                    <Badge className="bg-[oklch(0.32_0.08_265)] text-white">25%</Badge>
                   </div>
                   <p className="text-muted-foreground">
                     Demonstrated success in B2B software lead generation, quality of case studies, and strength of client references.
@@ -673,7 +674,7 @@ export default function Home() {
                 <CardContent className="pt-6">
                   <div className="flex items-center justify-between mb-2">
                     <h3 className="text-xl font-bold">Qualification Methodology</h3>
-                    <Badge className="bg-[oklch(0.32_0.08_155)] text-white">20%</Badge>
+                    <Badge className="bg-[oklch(0.32_0.08_265)] text-white">20%</Badge>
                   </div>
                   <p className="text-muted-foreground">
                     Rigor and thoroughness of proposed BANT qualification process and lead intelligence gathering approach.
@@ -685,7 +686,7 @@ export default function Home() {
                 <CardContent className="pt-6">
                   <div className="flex items-center justify-between mb-2">
                     <h3 className="text-xl font-bold">Capacity and Scalability</h3>
-                    <Badge className="bg-[oklch(0.32_0.08_155)] text-white">15%</Badge>
+                    <Badge className="bg-[oklch(0.32_0.08_265)] text-white">15%</Badge>
                   </div>
                   <p className="text-muted-foreground">
                     Ability to deliver consistent monthly volume and scale as the program grows.
@@ -740,7 +741,7 @@ export default function Home() {
               
               <div className="space-y-8">
                 <div className="relative flex items-start space-x-6">
-                  <div className="flex-shrink-0 w-16 h-16 rounded-full bg-[oklch(0.32_0.08_155)] text-white flex items-center justify-center font-bold z-10">
+                  <div className="flex-shrink-0 w-16 h-16 rounded-full bg-[oklch(0.32_0.08_265)] text-white flex items-center justify-center font-bold z-10">
                     <Calendar className="h-6 w-6" />
                   </div>
                   <Card className="flex-1">
@@ -755,7 +756,7 @@ export default function Home() {
                 </div>
                 
                 <div className="relative flex items-start space-x-6">
-                  <div className="flex-shrink-0 w-16 h-16 rounded-full bg-[oklch(0.68_0.09_55)] text-white flex items-center justify-center font-bold z-10">
+                  <div className="flex-shrink-0 w-16 h-16 rounded-full bg-[oklch(0.65_0.12_265)] text-white flex items-center justify-center font-bold z-10">
                     Q&A
                   </div>
                   <Card className="flex-1">
@@ -770,7 +771,7 @@ export default function Home() {
                 </div>
                 
                 <div className="relative flex items-start space-x-6">
-                  <div className="flex-shrink-0 w-16 h-16 rounded-full bg-[oklch(0.32_0.08_155)] text-white flex items-center justify-center font-bold z-10">
+                  <div className="flex-shrink-0 w-16 h-16 rounded-full bg-[oklch(0.32_0.08_265)] text-white flex items-center justify-center font-bold z-10">
                     <FileText className="h-6 w-6" />
                   </div>
                   <Card className="flex-1">
@@ -785,7 +786,7 @@ export default function Home() {
                 </div>
                 
                 <div className="relative flex items-start space-x-6">
-                  <div className="flex-shrink-0 w-16 h-16 rounded-full bg-[oklch(0.68_0.09_55)] text-white flex items-center justify-center font-bold z-10">
+                  <div className="flex-shrink-0 w-16 h-16 rounded-full bg-[oklch(0.65_0.12_265)] text-white flex items-center justify-center font-bold z-10">
                     <Users className="h-6 w-6" />
                   </div>
                   <Card className="flex-1">
@@ -800,7 +801,7 @@ export default function Home() {
                 </div>
                 
                 <div className="relative flex items-start space-x-6">
-                  <div className="flex-shrink-0 w-16 h-16 rounded-full bg-[oklch(0.32_0.08_155)] text-white flex items-center justify-center font-bold z-10">
+                  <div className="flex-shrink-0 w-16 h-16 rounded-full bg-[oklch(0.32_0.08_265)] text-white flex items-center justify-center font-bold z-10">
                     <Award className="h-6 w-6" />
                   </div>
                   <Card className="flex-1">
@@ -815,7 +816,7 @@ export default function Home() {
                 </div>
                 
                 <div className="relative flex items-start space-x-6">
-                  <div className="flex-shrink-0 w-16 h-16 rounded-full bg-[oklch(0.68_0.09_55)] text-white flex items-center justify-center font-bold z-10">
+                  <div className="flex-shrink-0 w-16 h-16 rounded-full bg-[oklch(0.65_0.12_265)] text-white flex items-center justify-center font-bold z-10">
                     <TrendingUp className="h-6 w-6" />
                   </div>
                   <Card className="flex-1">
@@ -846,7 +847,7 @@ export default function Home() {
                   <h3 className="text-xl font-bold mb-4">Required Sections</h3>
                   <div className="grid md:grid-cols-2 gap-4">
                     <div className="flex items-start space-x-3">
-                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_155)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
+                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_265)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
                         1
                       </div>
                       <div>
@@ -855,7 +856,7 @@ export default function Home() {
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_155)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
+                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_265)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
                         2
                       </div>
                       <div>
@@ -864,7 +865,7 @@ export default function Home() {
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_155)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
+                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_265)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
                         3
                       </div>
                       <div>
@@ -873,7 +874,7 @@ export default function Home() {
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_155)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
+                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_265)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
                         4
                       </div>
                       <div>
@@ -882,7 +883,7 @@ export default function Home() {
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_155)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
+                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_265)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
                         5
                       </div>
                       <div>
@@ -891,7 +892,7 @@ export default function Home() {
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_155)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
+                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_265)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
                         6
                       </div>
                       <div>
@@ -900,7 +901,7 @@ export default function Home() {
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_155)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
+                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_265)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
                         7
                       </div>
                       <div>
@@ -909,7 +910,7 @@ export default function Home() {
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_155)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
+                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_265)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
                         8
                       </div>
                       <div>
@@ -918,7 +919,7 @@ export default function Home() {
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_155)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
+                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_265)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
                         9
                       </div>
                       <div>
@@ -927,7 +928,7 @@ export default function Home() {
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_155)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
+                      <div className="w-6 h-6 rounded-full bg-[oklch(0.32_0.08_265)] text-white flex items-center justify-center flex-shrink-0 text-xs font-bold">
                         10
                       </div>
                       <div>
@@ -968,7 +969,7 @@ export default function Home() {
       </section>
 
       {/* Submit Section */}
-      <section id="submit" className="editorial-section bg-gradient-to-br from-[oklch(0.32_0.08_155)] to-[oklch(0.28_0.08_155)] text-white">
+      <section id="submit" className="editorial-section bg-gradient-to-br from-[oklch(0.32_0.08_265)] to-[oklch(0.28_0.08_265)] text-white">
         <div className="container">
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-4xl lg:text-5xl font-bold mb-6">Ready to Partner?</h2>
@@ -1001,7 +1002,7 @@ export default function Home() {
                   <Button 
                     size="lg" 
                     variant="outline" 
-                    className="w-full bg-white text-[oklch(0.32_0.08_155)] hover:bg-white/90"
+                    className="w-full bg-white text-[oklch(0.32_0.08_265)] hover:bg-white/90"
                   >
                     <Download className="mr-2 h-5 w-5" />
                     Download Full RFP Document
@@ -1031,11 +1032,12 @@ export default function Home() {
           <div className="max-w-6xl mx-auto">
             <div className="grid md:grid-cols-4 gap-8 mb-8">
               <div>
-                <div className="flex items-center space-x-2 mb-4">
-                  <div className="w-8 h-8 rounded bg-[oklch(0.32_0.08_155)] flex items-center justify-center">
-                    <span className="text-white font-bold text-sm">CH</span>
-                  </div>
-                  <span className="font-semibold">ConTech HQ</span>
+                <div className="mb-4">
+                  <img 
+                    src="https://files.manuscdn.com/user_upload_by_module/session_file/310419663032613412/pQFyUNEKfxVEWzVz.png" 
+                    alt="ConTech HQ Logo" 
+                    className="h-8"
+                  />
                 </div>
                 <p className="text-sm text-muted-foreground">
                   Transforming construction technology discovery through AI-powered market leadership.

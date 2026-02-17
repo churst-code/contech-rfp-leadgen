@@ -47,29 +47,29 @@
   --font-mono: 'JetBrains Mono', monospace;
 }
 
-/* Editorial Authority Design Theme
-   - Magazine-inspired layout with data-driven storytelling
-   - Restrained sophisticated palette: forest green, terracotta, off-white, charcoal
+/* ConTech HQ Brand Design
+   - Professional, modern layout with data-driven storytelling
+   - Brand palette: Navy blue (#2D3E7C), light accents, off-white, charcoal
    - Typography: Fraunces (display), Inter (body), JetBrains Mono (data)
    - Generous whitespace, refined interactions, editorial sophistication
 */
 
 :root {
-  /* Primary: Deep forest green - authority and credibility */
-  --primary: oklch(0.32 0.08 155);
-  --primary-foreground: oklch(0.98 0.01 155);
+  /* Primary: ConTech HQ Navy Blue - authority and credibility */
+  --primary: oklch(0.32 0.08 265);
+  --primary-foreground: oklch(0.98 0.01 265);
   
-  /* Accent: Warm terracotta - approachable expertise */
-  --accent-terracotta: oklch(0.68 0.09 55);
+  /* Accent: Light blue accent - approachable expertise */
+  --accent-blue: oklch(0.65 0.12 265);
   
-  --sidebar-primary: oklch(0.35 0.08 155);
-  --sidebar-primary-foreground: oklch(0.98 0.01 155);
+  --sidebar-primary: oklch(0.35 0.08 265);
+  --sidebar-primary-foreground: oklch(0.98 0.01 265);
   
-  --chart-1: oklch(0.45 0.10 155);
-  --chart-2: oklch(0.68 0.09 55);
-  --chart-3: oklch(0.55 0.08 155);
-  --chart-4: oklch(0.40 0.09 155);
-  --chart-5: oklch(0.75 0.08 55);
+  --chart-1: oklch(0.65 0.12 265);
+  --chart-2: oklch(0.48 0.15 265);
+  --chart-3: oklch(0.55 0.10 265);
+  --chart-4: oklch(0.38 0.12 265);
+  --chart-5: oklch(0.75 0.08 265);
   
   --radius: 0.25rem;
   
