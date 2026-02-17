@@ -6,6 +6,7 @@
    - Generous spacing and clean component design
 */
 
+import { useState } from 'react';
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -25,8 +26,13 @@ import {
   Download,
   Sparkles
 } from "lucide-react";
+import ProposalForm from '@/components/ProposalForm';
+import PreQualificationQuiz from '@/components/PreQualificationQuiz';
 
 export default function Home() {
+  const [showProposalForm, setShowProposalForm] = useState(false);
+  const [showQuiz, setShowQuiz] = useState(false);
+
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
     element?.scrollIntoView({ behavior: 'smooth' });
@@ -65,7 +71,8 @@ export default function Home() {
             </div>
             
             <Button 
-              onClick={() => scrollToSection('submit')}
+              onClick={() => setShowProposalForm(true)}
+              data-proposal-trigger
               className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold"
             >
               Submit Proposal
@@ -91,10 +98,10 @@ export default function Home() {
               Join our premium lead generation program delivering BANT-qualified SQLs to construction technology vendors across North America, Europe, and Oceania.
             </p>
             
-            <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+            <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
               <Button 
                 size="lg"
-                onClick={() => scrollToSection('submit')}
+                onClick={() => setShowProposalForm(true)}
                 className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold text-lg px-8"
               >
                 Submit Your Proposal
@@ -103,11 +110,23 @@ export default function Home() {
               <Button 
                 size="lg" 
                 variant="outline"
-                onClick={() => window.open('#', '_blank')}
+                onClick={() => window.open('/rfp.pdf', '_blank')}
                 className="border-2 border-dashed border-foreground/20 hover:border-foreground/40 text-lg px-8"
               >
                 <Download className="mr-2 h-5 w-5" />
                 Download RFP PDF
+              </Button>
+            </div>
+            
+            <div className="flex justify-center mb-12">
+              <Button 
+                size="sm"
+                variant="ghost"
+                onClick={() => setShowQuiz(true)}
+                className="text-primary hover:text-primary/80 hover:bg-primary/10"
+              >
+                <Sparkles className="mr-2 h-4 w-4" />
+                Take Pre-Qualification Quiz
               </Button>
             </div>
             
@@ -863,6 +882,10 @@ export default function Home() {
           </div>
         </div>
       </footer>
+
+      {/* Modal Components */}
+      {showProposalForm && <ProposalForm onClose={() => setShowProposalForm(false)} />}
+      {showQuiz && <PreQualificationQuiz onClose={() => setShowQuiz(false)} />}
     </div>
   );
 }
