@@ -796,7 +796,8 @@ export default function Home() {
                   </p>
                   <Button 
                     size="lg" 
-                    variant="outline" 
+                    variant="outline"
+                    onClick={() => window.open('/rfp.pdf', '_blank')}
                     className="w-full border-2 border-dashed border-primary/30 hover:border-primary/50"
                   >
                     <Download className="mr-2 h-5 w-5" />
