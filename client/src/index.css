@@ -41,71 +41,113 @@
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
   
-  /* Editorial Authority Design Theme - Custom Font Families */
-  --font-display: 'Fraunces', serif;
+  /* ConTech HQ Brand - Custom Font Families */
+  --font-display: 'Inter', sans-serif;
   --font-body: 'Inter', sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
 }
 
-/* ConTech HQ Brand Design
-   - Professional, modern layout with data-driven storytelling
-   - Brand palette: Navy blue (#2D3E7C), light accents, off-white, charcoal
-   - Typography: Fraunces (display), Inter (body), JetBrains Mono (data)
-   - Generous whitespace, refined interactions, editorial sophistication
+/* ConTech HQ Vendor Portal Design System
+   - Dark navy blue background with high contrast
+   - Lime green (#CDFF00) primary accent for CTAs
+   - White text on dark backgrounds
+   - Modern, tech-forward aesthetic with bold typography
+   - Generous spacing and clean component design
 */
 
 :root {
-  /* Primary: ConTech HQ Navy Blue - authority and credibility */
-  --primary: oklch(0.32 0.08 265);
-  --primary-foreground: oklch(0.98 0.01 265);
+  /* Primary: Bright lime green - high-energy CTA color */
+  --primary: oklch(0.92 0.20 130);
+  --primary-foreground: oklch(0.15 0.02 265);
   
-  /* Accent: Light blue accent - approachable expertise */
-  --accent-blue: oklch(0.65 0.12 265);
+  /* Accent: Lime green for highlights */
+  --accent-lime: oklch(0.92 0.20 130);
   
-  --sidebar-primary: oklch(0.35 0.08 265);
-  --sidebar-primary-foreground: oklch(0.98 0.01 265);
+  --sidebar-primary: oklch(0.92 0.20 130);
+  --sidebar-primary-foreground: oklch(0.15 0.02 265);
   
-  --chart-1: oklch(0.65 0.12 265);
-  --chart-2: oklch(0.48 0.15 265);
-  --chart-3: oklch(0.55 0.10 265);
-  --chart-4: oklch(0.38 0.12 265);
-  --chart-5: oklch(0.75 0.08 265);
+  --chart-1: oklch(0.92 0.20 130);
+  --chart-2: oklch(0.75 0.15 130);
+  --chart-3: oklch(0.60 0.12 130);
+  --chart-4: oklch(0.50 0.10 130);
+  --chart-5: oklch(0.40 0.08 130);
   
-  --radius: 0.25rem;
+  --radius: 0.5rem;
   
-  /* Off-white background - editorial luxury */
-  --background: oklch(0.98 0.005 85);
-  /* Charcoal text - professional authority */
-  --foreground: oklch(0.25 0.01 285);
+  /* Dark navy blue background - signature ConTech HQ color */
+  --background: oklch(0.12 0.03 265);
+  /* White text - high contrast */
+  --foreground: oklch(0.98 0.01 265);
   
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.25 0.01 285);
+  /* Cards: Slightly lighter navy with subtle border */
+  --card: oklch(0.16 0.03 265);
+  --card-foreground: oklch(0.98 0.01 265);
   
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.25 0.01 285);
+  --popover: oklch(0.16 0.03 265);
+  --popover-foreground: oklch(0.98 0.01 265);
   
-  --secondary: oklch(0.95 0.005 85);
-  --secondary-foreground: oklch(0.30 0.01 285);
+  /* Secondary: Muted navy */
+  --secondary: oklch(0.20 0.03 265);
+  --secondary-foreground: oklch(0.92 0.01 265);
   
-  --muted: oklch(0.94 0.005 85);
-  --muted-foreground: oklch(0.50 0.01 285);
+  /* Muted: Darker navy for subtle backgrounds */
+  --muted: oklch(0.18 0.03 265);
+  --muted-foreground: oklch(0.65 0.02 265);
   
-  --accent: oklch(0.94 0.005 85);
-  --accent-foreground: oklch(0.25 0.01 285);
+  /* Accent: Lime green */
+  --accent: oklch(0.92 0.20 130);
+  --accent-foreground: oklch(0.15 0.02 265);
   
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.985 0 0);
   
-  --border: oklch(0.88 0.005 85);
-  --input: oklch(0.88 0.005 85);
-  --ring: oklch(0.32 0.08 155);
+  /* Borders: Subtle lighter navy */
+  --border: oklch(0.25 0.03 265);
+  --input: oklch(0.20 0.03 265);
   
-  --sidebar: oklch(0.98 0.005 85);
-  --sidebar-foreground: oklch(0.25 0.01 285);
-  --sidebar-accent: oklch(0.94 0.005 85);
-  --sidebar-accent-foreground: oklch(0.25 0.01 285);
-  --sidebar-border: oklch(0.88 0.005 85);
-  --sidebar-ring: oklch(0.32 0.08 155);
+  --ring: oklch(0.92 0.20 130);
+  
+  --sidebar: oklch(0.16 0.03 265);
+  --sidebar-foreground: oklch(0.98 0.01 265);
+  --sidebar-accent: oklch(0.20 0.03 265);
+  --sidebar-accent-foreground: oklch(0.98 0.01 265);
+  --sidebar-border: oklch(0.25 0.03 265);
+  --sidebar-ring: oklch(0.92 0.20 130);
+}
+
+.dark {
+  --primary: oklch(0.92 0.20 130);
+  --primary-foreground: oklch(0.15 0.02 265);
+  --sidebar-primary: oklch(0.92 0.20 130);
+  --sidebar-primary-foreground: oklch(0.15 0.02 265);
+  --background: oklch(0.12 0.03 265);
+  --foreground: oklch(0.98 0.01 265);
+  --card: oklch(0.16 0.03 265);
+  --card-foreground: oklch(0.98 0.01 265);
+  --popover: oklch(0.16 0.03 265);
+  --popover-foreground: oklch(0.98 0.01 265);
+  --secondary: oklch(0.20 0.03 265);
+  --secondary-foreground: oklch(0.92 0.01 265);
+  --muted: oklch(0.18 0.03 265);
+  --muted-foreground: oklch(0.65 0.02 265);
+  --accent: oklch(0.92 0.20 130);
+  --accent-foreground: oklch(0.15 0.02 265);
+  --destructive: oklch(0.704 0.191 22.216);
+  --destructive-foreground: oklch(0.985 0 0);
+  --border: oklch(0.25 0.03 265);
+  --input: oklch(0.20 0.03 265);
+  --ring: oklch(0.92 0.20 130);
+  --chart-1: oklch(0.92 0.20 130);
+  --chart-2: oklch(0.75 0.15 130);
+  --chart-3: oklch(0.60 0.12 130);
+  --chart-4: oklch(0.50 0.10 130);
+  --chart-5: oklch(0.40 0.08 130);
+  --sidebar: oklch(0.16 0.03 265);
+  --sidebar-foreground: oklch(0.98 0.01 265);
+  --sidebar-accent: oklch(0.20 0.03 265);
+  --sidebar-accent-foreground: oklch(0.98 0.01 265);
+  --sidebar-border: oklch(0.25 0.03 265);
+  --sidebar-ring: oklch(0.92 0.20 130);
 }
 
 @layer base {
@@ -114,8 +156,7 @@
   }
   body {
     @apply bg-background text-foreground;
-    font-family: var(--font-body);
-    font-feature-settings: "kern" 1, "liga" 1;
+    font-family: 'Inter', sans-serif;
   }
   button:not(:disabled),
   [role="button"]:not([aria-disabled="true"]),
@@ -129,64 +170,20 @@
     @apply cursor-pointer;
   }
   
-  /* Editorial typography hierarchy */
   h1, h2, h3, h4, h5, h6 {
-    font-family: var(--font-display);
     font-weight: 700;
-    line-height: 1.1;
-    letter-spacing: -0.02em;
-  }
-  
-  h1 {
-    font-size: clamp(2.5rem, 5vw, 4.5rem);
-    font-weight: 800;
-  }
-  
-  h2 {
-    font-size: clamp(2rem, 4vw, 3.5rem);
-    font-weight: 700;
-  }
-  
-  h3 {
-    font-size: clamp(1.5rem, 3vw, 2.5rem);
-    font-weight: 700;
-  }
-  
-  h4 {
-    font-size: clamp(1.25rem, 2.5vw, 1.75rem);
-    font-weight: 600;
-  }
-  
-  p {
-    line-height: 1.7;
-    font-size: 1rem;
-  }
-  
-  /* Monospace for data/metrics */
-  .font-mono {
-    font-family: var(--font-mono);
   }
 }
 
 @layer components {
   /**
    * Custom container utility that centers content and adds responsive padding.
-   *
-   * This overrides Tailwind's default container behavior to:
-   * - Auto-center content (mx-auto)
-   * - Add responsive horizontal padding
-   * - Set max-width for large screens
-   *
-   * Usage: <div className="container">...</div>
-   *
-   * For custom widths, use max-w-* utilities directly:
-   * <div className="max-w-6xl mx-auto px-4">...</div>
    */
   .container {
     width: 100%;
     margin-left: auto;
     margin-right: auto;
-    padding-left: 1rem; /* 16px - mobile padding */
+    padding-left: 1rem;
     padding-right: 1rem;
   }
 
@@ -197,53 +194,40 @@
 
   @media (min-width: 640px) {
     .container {
-      padding-left: 1.5rem; /* 24px - tablet padding */
+      padding-left: 1.5rem;
       padding-right: 1.5rem;
     }
   }
 
   @media (min-width: 1024px) {
     .container {
-      padding-left: 2rem; /* 32px - desktop padding */
+      padding-left: 2rem;
       padding-right: 2rem;
-      max-width: 1280px; /* Standard content width */
+      max-width: 1280px;
     }
   }
   
-  /* Editorial-specific utilities */
+  /* Vendor Portal Style Components */
+  .editorial-section {
+    @apply py-16 lg:py-24;
+  }
+  
   .reading-width {
     max-width: 65ch;
   }
   
-  .editorial-section {
-    padding-top: 7.5rem;
-    padding-bottom: 7.5rem;
+  /* Lime green checkmark icon style */
+  .check-icon {
+    @apply text-[oklch(0.92_0.20_130)];
   }
   
-  @media (min-width: 1024px) {
-    .editorial-section {
-      padding-top: 10rem;
-      padding-bottom: 10rem;
-    }
+  /* Feature card with subtle border */
+  .feature-card {
+    @apply bg-card border border-border rounded-lg p-6;
   }
   
-  /* Horizontal rule with decorative element */
-  .editorial-divider {
-    position: relative;
-    border: none;
-    height: 1px;
-    background: oklch(0.88 0.005 85);
-    margin: 4rem 0;
-  }
-  
-  .editorial-divider::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 3rem;
-    height: 3px;
-    background: oklch(0.32 0.08 155);
+  /* Numbered step circle */
+  .step-number {
+    @apply w-12 h-12 rounded-full bg-[oklch(0.92_0.20_130)] text-[oklch(0.15_0.02_265)] flex items-center justify-center font-bold text-xl;
   }
 }
