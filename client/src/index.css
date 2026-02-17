@@ -40,77 +40,72 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+  
+  /* Editorial Authority Design Theme - Custom Font Families */
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
 }
+
+/* Editorial Authority Design Theme
+   - Magazine-inspired layout with data-driven storytelling
+   - Restrained sophisticated palette: forest green, terracotta, off-white, charcoal
+   - Typography: Fraunces (display), Inter (body), JetBrains Mono (data)
+   - Generous whitespace, refined interactions, editorial sophistication
+*/
 
 :root {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-600);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
-  --radius: 0.65rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.235 0.015 65);
+  /* Primary: Deep forest green - authority and credibility */
+  --primary: oklch(0.32 0.08 155);
+  --primary-foreground: oklch(0.98 0.01 155);
+  
+  /* Accent: Warm terracotta - approachable expertise */
+  --accent-terracotta: oklch(0.68 0.09 55);
+  
+  --sidebar-primary: oklch(0.35 0.08 155);
+  --sidebar-primary-foreground: oklch(0.98 0.01 155);
+  
+  --chart-1: oklch(0.45 0.10 155);
+  --chart-2: oklch(0.68 0.09 55);
+  --chart-3: oklch(0.55 0.08 155);
+  --chart-4: oklch(0.40 0.09 155);
+  --chart-5: oklch(0.75 0.08 55);
+  
+  --radius: 0.25rem;
+  
+  /* Off-white background - editorial luxury */
+  --background: oklch(0.98 0.005 85);
+  /* Charcoal text - professional authority */
+  --foreground: oklch(0.25 0.01 285);
+  
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.235 0.015 65);
+  --card-foreground: oklch(0.25 0.01 285);
+  
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.235 0.015 65);
-  --secondary: oklch(0.98 0.001 286.375);
-  --secondary-foreground: oklch(0.4 0.015 65);
-  --muted: oklch(0.967 0.001 286.375);
-  --muted-foreground: oklch(0.552 0.016 285.938);
-  --accent: oklch(0.967 0.001 286.375);
-  --accent-foreground: oklch(0.141 0.005 285.823);
+  --popover-foreground: oklch(0.25 0.01 285);
+  
+  --secondary: oklch(0.95 0.005 85);
+  --secondary-foreground: oklch(0.30 0.01 285);
+  
+  --muted: oklch(0.94 0.005 85);
+  --muted-foreground: oklch(0.50 0.01 285);
+  
+  --accent: oklch(0.94 0.005 85);
+  --accent-foreground: oklch(0.25 0.01 285);
+  
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(0.92 0.004 286.32);
-  --input: oklch(0.92 0.004 286.32);
-  --ring: oklch(0.623 0.214 259.815);
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.235 0.015 65);
-  --sidebar-accent: oklch(0.967 0.001 286.375);
-  --sidebar-accent-foreground: oklch(0.141 0.005 285.823);
-  --sidebar-border: oklch(0.92 0.004 286.32);
-  --sidebar-ring: oklch(0.623 0.214 259.815);
-}
-
-.dark {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-500);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --background: oklch(0.141 0.005 285.823);
-  --foreground: oklch(0.85 0.005 65);
-  --card: oklch(0.21 0.006 285.885);
-  --card-foreground: oklch(0.85 0.005 65);
-  --popover: oklch(0.21 0.006 285.885);
-  --popover-foreground: oklch(0.85 0.005 65);
-  --secondary: oklch(0.24 0.006 286.033);
-  --secondary-foreground: oklch(0.7 0.005 65);
-  --muted: oklch(0.274 0.006 286.033);
-  --muted-foreground: oklch(0.705 0.015 286.067);
-  --accent: oklch(0.274 0.006 286.033);
-  --accent-foreground:  oklch(0.92 0.005 65);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.488 0.243 264.376);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
-  --sidebar: oklch(0.21 0.006 285.885);
-  --sidebar-foreground: oklch(0.85 0.005 65);
-  --sidebar-accent: oklch(0.274 0.006 286.033);
-  --sidebar-accent-foreground:  oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.488 0.243 264.376);
+  
+  --border: oklch(0.88 0.005 85);
+  --input: oklch(0.88 0.005 85);
+  --ring: oklch(0.32 0.08 155);
+  
+  --sidebar: oklch(0.98 0.005 85);
+  --sidebar-foreground: oklch(0.25 0.01 285);
+  --sidebar-accent: oklch(0.94 0.005 85);
+  --sidebar-accent-foreground: oklch(0.25 0.01 285);
+  --sidebar-border: oklch(0.88 0.005 85);
+  --sidebar-ring: oklch(0.32 0.08 155);
 }
 
 @layer base {
@@ -119,6 +114,8 @@
   }
   body {
     @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    font-feature-settings: "kern" 1, "liga" 1;
   }
   button:not(:disabled),
   [role="button"]:not([aria-disabled="true"]),
@@ -130,6 +127,44 @@
   input[type="checkbox"]:not(:disabled),
   input[type="radio"]:not(:disabled) {
     @apply cursor-pointer;
+  }
+  
+  /* Editorial typography hierarchy */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+  
+  h1 {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 800;
+  }
+  
+  h2 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 700;
+  }
+  
+  h3 {
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    font-weight: 700;
+  }
+  
+  h4 {
+    font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+    font-weight: 600;
+  }
+  
+  p {
+    line-height: 1.7;
+    font-size: 1rem;
+  }
+  
+  /* Monospace for data/metrics */
+  .font-mono {
+    font-family: var(--font-mono);
   }
 }
 
@@ -173,5 +208,42 @@
       padding-right: 2rem;
       max-width: 1280px; /* Standard content width */
     }
+  }
+  
+  /* Editorial-specific utilities */
+  .reading-width {
+    max-width: 65ch;
+  }
+  
+  .editorial-section {
+    padding-top: 7.5rem;
+    padding-bottom: 7.5rem;
+  }
+  
+  @media (min-width: 1024px) {
+    .editorial-section {
+      padding-top: 10rem;
+      padding-bottom: 10rem;
+    }
+  }
+  
+  /* Horizontal rule with decorative element */
+  .editorial-divider {
+    position: relative;
+    border: none;
+    height: 1px;
+    background: oklch(0.88 0.005 85);
+    margin: 4rem 0;
+  }
+  
+  .editorial-divider::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 3rem;
+    height: 3px;
+    background: oklch(0.32 0.08 155);
   }
 }
