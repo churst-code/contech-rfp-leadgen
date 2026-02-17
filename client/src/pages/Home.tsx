@@ -22,15 +22,13 @@ import {
   BarChart3,
   Globe,
   Shield,
-  ArrowRight,
   Download,
-  Sparkles
+  Sparkles,
+  Mail
 } from "lucide-react";
-import ProposalForm from '@/components/ProposalForm';
 import PreQualificationQuiz from '@/components/PreQualificationQuiz';
 
 export default function Home() {
-  const [showProposalForm, setShowProposalForm] = useState(false);
   const [showQuiz, setShowQuiz] = useState(false);
 
   const scrollToSection = (id: string) => {
@@ -70,13 +68,12 @@ export default function Home() {
               </button>
             </div>
             
-            <Button 
-              onClick={() => setShowProposalForm(true)}
-              data-proposal-trigger
-              className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold"
+            <a 
+              href="mailto:partnerships@contechhq.com"
+              className="text-sm font-medium text-primary hover:text-primary/80 transition-colors"
             >
-              Submit Proposal
-            </Button>
+              partnerships@contechhq.com
+            </a>
           </div>
         </div>
       </nav>
@@ -98,24 +95,33 @@ export default function Home() {
               Join our premium lead generation program delivering BANT-qualified SQLs to construction technology vendors across North America, Europe, and Oceania.
             </p>
             
-            <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
-              <Button 
-                size="lg"
-                onClick={() => setShowProposalForm(true)}
-                className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold text-lg px-8"
-              >
-                Submit Your Proposal
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Button>
-              <Button 
-                size="lg" 
-                variant="outline"
-                onClick={() => window.open('/rfp.pdf', '_blank')}
-                className="border-2 border-dashed border-foreground/20 hover:border-foreground/40 text-lg px-8"
-              >
-                <Download className="mr-2 h-5 w-5" />
-                Download RFP PDF
-              </Button>
+            <div className="mb-8">
+              <div className="bg-primary/10 border border-primary/30 rounded-lg p-6 mb-6 max-w-2xl mx-auto">
+                <p className="text-foreground/80 mb-3 text-center">
+                  <strong className="text-foreground">Submit your proposal via email to:</strong>
+                </p>
+                <a 
+                  href="mailto:partnerships@contechhq.com"
+                  className="text-2xl font-bold text-primary hover:text-primary/80 transition-colors block text-center"
+                >
+                  partnerships@contechhq.com
+                </a>
+                <p className="text-sm text-foreground/60 mt-3 text-center">
+                  Deadline: March 3, 2026 at 5:00 PM EST
+                </p>
+              </div>
+              
+              <div className="flex justify-center">
+                <Button 
+                  size="lg" 
+                  variant="outline"
+                  onClick={() => window.open('/rfp.pdf', '_blank')}
+                  className="border-2 border-dashed border-foreground/20 hover:border-foreground/40 text-lg px-8"
+                >
+                  <Download className="mr-2 h-5 w-5" />
+                  Download RFP PDF
+                </Button>
+              </div>
             </div>
             
             <div className="flex justify-center mb-12">
@@ -803,13 +809,29 @@ export default function Home() {
               </Card>
             </div>
             
-            <Button 
-              size="lg"
-              className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold text-lg px-12"
-            >
-              Submit Your Proposal Now
-              <ArrowRight className="ml-2 h-5 w-5" />
-            </Button>
+            <div className="bg-primary/10 border border-primary/30 rounded-lg p-8 max-w-2xl mx-auto">
+              <div className="flex items-center justify-center mb-4">
+                <Mail className="h-8 w-8 text-primary mr-3" />
+                <h3 className="text-2xl font-bold text-foreground">Ready to Submit?</h3>
+              </div>
+              <p className="text-foreground/80 mb-4 text-center">
+                Email your complete proposal to:
+              </p>
+              <a 
+                href="mailto:partnerships@contechhq.com"
+                className="text-3xl font-bold text-primary hover:text-primary/80 transition-colors block text-center mb-4"
+              >
+                partnerships@contechhq.com
+              </a>
+              <div className="text-center">
+                <p className="text-sm text-foreground/60">
+                  <strong>Subject Line:</strong> RFP Submission: Lead Generation Agency Partnership - [Your Agency Name]
+                </p>
+                <p className="text-sm text-foreground/60 mt-2">
+                  <strong>Deadline:</strong> March 3, 2026 at 5:00 PM EST
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -884,7 +906,6 @@ export default function Home() {
       </footer>
 
       {/* Modal Components */}
-      {showProposalForm && <ProposalForm onClose={() => setShowProposalForm(false)} />}
       {showQuiz && <PreQualificationQuiz onClose={() => setShowQuiz(false)} />}
     </div>
   );

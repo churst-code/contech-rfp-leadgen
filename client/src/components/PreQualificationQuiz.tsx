@@ -199,14 +199,12 @@ export default function PreQualificationQuiz({ onClose }: PreQualificationQuizPr
                   {recommendation.status !== 'developing' && (
                     <Button
                       onClick={() => {
+                        window.location.href = 'mailto:partnerships@contechhq.com?subject=RFP Submission: Lead Generation Agency Partnership';
                         onClose();
-                        // Trigger proposal form
-                        const submitButton = document.querySelector('[data-proposal-trigger]') as HTMLButtonElement;
-                        if (submitButton) submitButton.click();
                       }}
                       className="flex-1 bg-primary text-primary-foreground hover:bg-primary/90"
                     >
-                      Submit Proposal
+                      Email Proposal
                     </Button>
                   )}
                 </div>
