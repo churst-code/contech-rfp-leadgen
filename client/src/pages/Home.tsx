@@ -40,7 +40,7 @@ export default function Home() {
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center">
               <img 
-                src="https://files.manuscdn.com/user_upload_by_module/session_file/310419663032613412/pQFyUNEKfxVEWzVz.png" 
+                src="https://files.manuscdn.com/user_upload_by_module/session_file/310419663032613412/POrYWXAAMDcNhCsq.png" 
                 alt="ConTech HQ Logo" 
                 className="h-7"
               />
@@ -103,25 +103,26 @@ export default function Home() {
               <Button 
                 size="lg" 
                 variant="outline"
-                onClick={() => scrollToSection('opportunity')}
+                onClick={() => window.open('#', '_blank')}
                 className="border-2 border-dashed border-foreground/20 hover:border-foreground/40 text-lg px-8"
               >
-                Learn More
+                <Download className="mr-2 h-5 w-5" />
+                Download RFP PDF
               </Button>
             </div>
             
             <div className="grid grid-cols-3 gap-6 pt-8 max-w-2xl mx-auto">
               <div className="flex items-center justify-center space-x-2">
                 <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0" />
-                <span className="text-sm text-foreground/70">Free to list</span>
+                <span className="text-sm text-foreground/70">B2B SaaS expertise</span>
               </div>
               <div className="flex items-center justify-center space-x-2">
                 <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0" />
-                <span className="text-sm text-foreground/70">$350 per SQL</span>
+                <span className="text-sm text-foreground/70">BANT qualification</span>
               </div>
               <div className="flex items-center justify-center space-x-2">
                 <CheckCircle2 className="h-5 w-5 text-primary flex-shrink-0" />
-                <span className="text-sm text-foreground/70">3-month term</span>
+                <span className="text-sm text-foreground/70">Proven track record</span>
               </div>
             </div>
           </div>
@@ -148,7 +149,7 @@ export default function Home() {
                   <div>
                     <h3 className="text-xl font-bold mb-2">Market Leadership</h3>
                     <p className="text-foreground/70">
-                      Comprehensive marketplace featuring 40+ construction technology vendors with deep insights into buyer behavior and technology adoption trends.
+                      Comprehensive marketplace featuring hundreds of construction technology vendors with deep insights into buyer behavior and technology adoption trends. Visit <a href="https://www.contechhq.com/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">contechhq.com</a>
                     </p>
                   </div>
                 </div>
@@ -205,9 +206,9 @@ export default function Home() {
                   <div className="flex items-start space-x-4">
                     <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
                     <div>
-                      <h4 className="font-bold mb-2 text-lg">Predictable Revenue</h4>
+                      <h4 className="font-semibold mb-2 text-lg">Predictable Revenue</h4>
                       <p className="text-foreground/70">
-                        Recurring monthly volume scaling from 60 to 120+ SQLs as we grow, providing stable, predictable partnership income.
+                        Recurring contract volume scaling from 60 to 120+ SQLs as we grow, providing stable, predictable partnership income.
                       </p>
                     </div>
                   </div>
@@ -247,7 +248,7 @@ export default function Home() {
               <CardContent className="pt-6">
                 <h3 className="text-2xl font-bold mb-4">Program Economics</h3>
                 <p className="text-lg text-foreground/80 mb-4">
-                  Our vendor clients pay <span className="font-mono font-bold text-primary">$575 per SQL</span>, reflecting the premium nature of our offering. We value quality over cost and are prepared to pay competitive rates for partners who consistently meet our rigorous standards.
+                  Our vendor clients pay <span className="font-mono font-bold text-primary">$575+ per SQL</span>, reflecting the premium nature of our offering. We value quality over cost and are prepared to pay competitive rates for partners who consistently meet our rigorous standards.
                 </p>
                 <p className="text-foreground/70">
                   The exact compensation structure is open for proposal in your submission. Successful partners will benefit from predictable, recurring revenue as we scale operations.
@@ -285,7 +286,7 @@ export default function Home() {
                           <h4 className="font-semibold mb-2 text-primary">Target Profile</h4>
                           <ul className="space-y-1 text-foreground/70">
                             <li>• Industry: Construction (GCs, specialty contractors)</li>
-                            <li>• Company Size: 50-5,000 employees</li>
+                            <li>• Company Size: 25-2,000 employees</li>
                             <li>• Geography: North America, EU, Australia, NZ</li>
                           </ul>
                         </div>
@@ -802,7 +803,7 @@ export default function Home() {
               <div>
                 <div className="mb-4">
                   <img 
-                    src="https://files.manuscdn.com/user_upload_by_module/session_file/310419663032613412/pQFyUNEKfxVEWzVz.png" 
+                    src="https://files.manuscdn.com/user_upload_by_module/session_file/310419663032613412/POrYWXAAMDcNhCsq.png" 
                     alt="ConTech HQ Logo" 
                     className="h-7"
                   />
