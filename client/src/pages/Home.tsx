@@ -6,7 +6,7 @@
    - Generous spacing and clean component design
 */
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -27,9 +27,15 @@ import {
   Mail
 } from "lucide-react";
 import PreQualificationQuiz from '@/components/PreQualificationQuiz';
+import { analytics } from '@/lib/analytics';
 
 export default function Home() {
   const [showQuiz, setShowQuiz] = useState(false);
+
+  // Track page load
+  useEffect(() => {
+    analytics.trackPageLoad();
+  }, []);
 
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
@@ -70,6 +76,7 @@ export default function Home() {
             
             <a 
               href="mailto:partnerships@contechhq.com"
+              onClick={() => analytics.trackEmailClick('navigation')}
               className="text-sm font-medium text-primary hover:text-primary/80 transition-colors"
             >
               partnerships@contechhq.com
@@ -102,6 +109,7 @@ export default function Home() {
                 </p>
                 <a 
                   href="mailto:partnerships@contechhq.com"
+                  onClick={() => analytics.trackEmailClick('hero')}
                   className="text-2xl font-bold text-primary hover:text-primary/80 transition-colors block text-center"
                 >
                   partnerships@contechhq.com
@@ -115,7 +123,10 @@ export default function Home() {
                 <Button 
                   size="lg" 
                   variant="outline"
-                  onClick={() => window.open('/rfp.pdf', '_blank')}
+                  onClick={() => {
+                    analytics.trackPDFDownload('hero');
+                    window.open('/rfp.pdf', '_blank');
+                  }}
                   className="border-2 border-dashed border-foreground/20 hover:border-foreground/40 text-lg px-8"
                 >
                   <Download className="mr-2 h-5 w-5" />
@@ -128,7 +139,10 @@ export default function Home() {
               <Button 
                 size="sm"
                 variant="ghost"
-                onClick={() => setShowQuiz(true)}
+                onClick={() => {
+                  analytics.trackQuizStarted();
+                  setShowQuiz(true);
+                }}
                 className="text-primary hover:text-primary/80 hover:bg-primary/10"
               >
                 <Sparkles className="mr-2 h-4 w-4" />
@@ -797,7 +811,10 @@ export default function Home() {
                   <Button 
                     size="lg" 
                     variant="outline"
-                    onClick={() => window.open('/rfp.pdf', '_blank')}
+                    onClick={() => {
+                      analytics.trackPDFDownload('bottom');
+                      window.open('/rfp.pdf', '_blank');
+                    }}
                     className="w-full border-2 border-dashed border-primary/30 hover:border-primary/50"
                   >
                     <Download className="mr-2 h-5 w-5" />
@@ -820,6 +837,7 @@ export default function Home() {
               </p>
               <a 
                 href="mailto:partnerships@contechhq.com"
+                onClick={() => analytics.trackEmailClick('submission')}
                 className="text-3xl font-bold text-primary hover:text-primary/80 transition-colors block text-center mb-4"
               >
                 partnerships@contechhq.com

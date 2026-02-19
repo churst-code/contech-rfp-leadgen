@@ -5,6 +5,7 @@ import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Label } from '@/components/ui/label';
 import { Progress } from '@/components/ui/progress';
 import { CheckCircle2, XCircle, AlertCircle, X, ArrowRight, ArrowLeft } from 'lucide-react';
+import { analytics } from '@/lib/analytics';
 
 interface PreQualificationQuizProps {
   onClose: () => void;
@@ -82,6 +83,10 @@ export default function PreQualificationQuiz({ onClose }: PreQualificationQuizPr
     if (currentQuestion < questions.length - 1) {
       setCurrentQuestion(currentQuestion + 1);
     } else {
+      const score = calculateScore();
+      const maxScore = questions.length * 3;
+      const recommendation = getRecommendation(score);
+      analytics.trackQuizCompleted(score, maxScore, recommendation.status);
       setShowResults(true);
     }
   };
@@ -199,6 +204,7 @@ export default function PreQualificationQuiz({ onClose }: PreQualificationQuizPr
                   {recommendation.status !== 'developing' && (
                     <Button
                       onClick={() => {
+                        analytics.trackEmailClick('quiz');
                         window.location.href = 'mailto:partnerships@contechhq.com?subject=RFP Submission: Lead Generation Agency Partnership';
                         onClose();
                       }}
@@ -231,7 +237,12 @@ export default function PreQualificationQuiz({ onClose }: PreQualificationQuizPr
               <Button
                 variant="ghost"
                 size="icon"
-                onClick={onClose}
+                onClick={() => {
+                  if (!showResults) {
+                    analytics.trackQuizAbandoned(currentQuestion + 1, questions.length);
+                  }
+                  onClose();
+                }}
                 className="text-foreground/60 hover:text-foreground"
               >
                 <X className="h-5 w-5" />
